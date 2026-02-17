@@ -1,0 +1,8 @@
+
+{
+  "name": "Air Tanzania Cargo",
+  "description": "A professional cargo management platform for Air Tanzania featuring real-time tracking, booking, schedules, and agent dashboards.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
